@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gowrishankar H | B.Tech AIML Student Portfolio</title>
+  <meta name="description" content="E-Portfolio of Gowrishankar H, a passionate B.Tech student in Artificial Intelligence and Machine Learning (AIML) at REVA University. Showcase of projects, skills, and accomplishments.">
+  <link rel="stylesheet" href="index.css">
+  <!-- Font Awesome for sleek modern icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Floating animated glow shapes in the background -->
+  <div class="glow-bg">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+  </div>
+
+  <!-- Header Navbar -->
+  <header>
+    <a href="#home" class="logo" id="nav-logo">
+      <i class="fa-solid fa-brain"></i><span>GOWRI.AI</span>
+    </a>
+    <nav>
+      <ul id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- HOME SECTION -->
+  <section id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-welcome">Hello World, I am</span>
+        <h1 class="hero-name">Gowrishankar H</h1>
+        <div class="hero-title-container">
+          <span>A passionate </span><span class="hero-title" id="typing-text"></span>
+        </div>
+        <p class="hero-objective">
+          B.Tech student specializing in Artificial Intelligence and Machine Learning at REVA University. 
+          Driven by a curiosity to solve complex problems and build innovative solutions using Machine Learning, 
+          Data Analysis, and advanced algorithms. Seeking to leverage coding and problem-solving skills to 
+          drive cutting-edge AI breakthroughs.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary"><i class="fa-regular fa-paper-plane"></i> Get in Touch</a>
+          <a href="#resume" class="btn btn-secondary"><i class="fa-solid fa-download"></i> View Resume</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-image-glow"></div>
+        <img src="profile.png" alt="Gowrishankar H Profile" class="hero-image" id="profile-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION -->
+  <section id="about">
+    <div class="section-header">
+      <span class="section-tag">Who I Am</span>
+      <h2 class="section-title">About <span>Me</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="glass-card about-info">
+        <h3><i class="fa-regular fa-user"></i> Personal Profile</h3>
+        <ul class="info-list">
+          <li class="info-item">
+            <span class="info-label">Full Name</span>
+            <span class="info-value">Gowrishankar H</span>
+          </li>
+          <li class="info-item">
+            <span class="info-label">Domain</span>
+            <span class="info-value">AI, ML & Software Eng.</span>
+          </li>
+          <li class="info-item">
+            <span class="info-label">Institution</span>
+            <span class="info-value">REVA University</span>
+          </li>
+          <li class="info-item">
+            <span class="info-label">Location</span>
+            <span class="info-value">Bengaluru, India</span>
+          </li>
+        </ul>
+        <div class="strengths-grid">
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-bolt"></i></div>
+            <div>
+              <div class="strength-title">Analytical Mindset</div>
+              <div class="strength-desc">Strong problem-solving capability applied to complex coding scenarios.</div>
+            </div>
+          </div>
+          <div class="strength-card">
+            <div class="strength-icon"><i class="fa-solid fa-code"></i></div>
+            <div>
+              <div class="strength-title">Adaptable Developer</div>
+              <div class="strength-desc">Rapidly learning new languages, paradigms, and AIML frameworks.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card about-hobbies">
+        <h3><i class="fa-solid fa-heart"></i> Interests & Hobbies</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 25px;">
+          Outside of my academic curriculum, I enjoy engaging in hobbies that keep my mind active, inspire creativity, 
+          and challenge my computational thinking capabilities.
+        </p>
+        <div class="hobbies-grid">
+          <div class="hobby-card">
+            <span class="hobby-icon">🧩</span>
+            <div class="hobby-title">Solving Puzzles</div>
+          </div>
+          <div class="hobby-card">
+            <span class="hobby-icon">🎨</span>
+            <div class="hobby-title">Digital Art & Design</div>
+          </div>
+          <div class="hobby-card">
+            <span class="hobby-icon">📊</span>
+            <div class="hobby-title">Analyzing Datasets</div>
+          </div>
+          <div class="hobby-card">
+            <span class="hobby-icon">🚀</span>
+            <div class="hobby-title">Tech Exploring</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION SECTION -->
+  <section id="education">
+    <div class="section-header">
+      <span class="section-tag">My Journey</span>
+      <h2 class="section-title">Academic <span>Education</span></h2>
+    </div>
+    <div class="education-timeline">
+      <!-- Item 1: B.Tech -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-content">
+          <div class="timeline-year">2025 — 2029</div>
+          <div class="timeline-degree">B.Tech in Artificial Intelligence & Machine Learning</div>
+          <div class="timeline-institution">REVA University</div>
+          <div class="timeline-details">
+            Focusing on Deep Learning, Machine Learning Algorithms, Python Programming, Probability & Statistics, Data Structures, and Computer Architecture.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2: Pre-University / Senior Secondary School -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-content">
+          <div class="timeline-year">2023 — 2025</div>
+          <div class="timeline-degree">Pre-University Education (PCMC)</div>
+          <div class="timeline-institution">Senior Secondary College</div>
+          <div class="timeline-details">
+            Studied Physics, Chemistry, Mathematics, and Computer Science. Built solid foundations in logical reasoning, algebra, and basic C/Python syntax.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills">
+    <div class="section-header">
+      <span class="section-tag">What I Can Do</span>
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+    </div>
+    <div class="skills-grid">
+      <!-- Languages -->
+      <div class="glass-card skills-category">
+        <h3><i class="fa-solid fa-code"></i> Programming</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <div class="skill-name-percentage">
+              <span class="skill-name">Python</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-percentage="85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-percentage">
+              <span class="skill-name">C Programming</span>
+              <span class="skill-percentage">80%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-percentage="80%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-percentage">
+              <span class="skill-name">HTML / CSS / JS</span>
+              <span class="skill-percentage">75%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-percentage="75%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AIML & Data Science -->
+      <div class="glass-card skills-category">
+        <h3><i class="fa-solid fa-gears"></i> AI & Data Science</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <div class="skill-name-percentage">
+              <span class="skill-name">Machine Learning (Scikit-Learn, Pandas)</span>
+              <span class="skill-percentage">70%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-percentage="70%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-percentage">
+              <span class="skill-name">Data Analysis & Visualization</span>
+              <span class="skill-percentage">75%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-percentage="75%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-percentage">
+              <span class="skill-name">Numerical Computing (NumPy, SciPy)</span>
+              <span class="skill-percentage">70%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-percentage="70%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Methodologies -->
+      <div class="glass-card skills-category">
+        <h3><i class="fa-solid fa-lightbulb"></i> Core Capabilities</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <div class="skill-name-percentage">
+              <span class="skill-name">Problem Solving & Algorithms</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-percentage="85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-percentage">
+              <span class="skill-name">Analytical Thinking</span>
+              <span class="skill-percentage">90%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-percentage="90%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-percentage">
+              <span class="skill-name">Object-Oriented Programming (OOP)</span>
+              <span class="skill-percentage">75%</span>
+            </div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-percentage="75%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION WITH LABS -->
+  <section id="projects">
+    <div class="section-header">
+      <span class="section-tag">Interactive Portfolio Lab</span>
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+    </div>
+
+    <!-- Tabs for normal view and interactive live view -->
+    <div class="project-tabs">
+      <button class="project-tab-btn active" onclick="switchTab('all')">Show All</button>
+      <button class="project-tab-btn" onclick="switchTab('aiml')">AI & Data Science</button>
+      <button class="project-tab-btn" onclick="switchTab('utilities')">Interactive Tools</button>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Project 1: Sudoku Backtracking Solver Description -->
+      <div class="glass-card project-card" data-category="utilities">
+        <div class="project-image-box">
+          <div class="project-img-placeholder"><i class="fa-solid fa-table-cells"></i></div>
+        </div>
+        <div class="project-meta">
+          <span class="project-category">Utility / Algorithm</span>
+          <span class="project-tag">Interactive</span>
+        </div>
+        <h3 class="project-title">Sudoku Solver Visualizer</h3>
+        <p class="project-desc">
+          An interactive web-based solver that visualizes the standard recursive backtracking algorithm. 
+          Allows users to input puzzles, control speed, and witness constraints-solving processes in real-time.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">HTML5</span>
+          <span class="project-tag">CSS Grid</span>
+          <span class="project-tag">JavaScript</span>
+          <span class="project-tag">Algorithms</span>
+        </div>
+        <div class="project-links">
+          <a href="#sudoku-lab" class="project-link"><i class="fa-solid fa-play"></i> Try Interactive Lab</a>
+        </div>
+      </div>
+
+      <!-- Project 2: 2D Graphics Editor Canvas Description -->
+      <div class="glass-card project-card" data-category="utilities">
+        <div class="project-image-box">
+          <div class="project-img-placeholder"><i class="fa-solid fa-palette"></i></div>
+        </div>
+        <div class="project-meta">
+          <span class="project-category">Graphics / Canvas</span>
+          <span class="project-tag">Interactive</span>
+        </div>
+        <h3 class="project-title">2D Graphics Vector Canvas</h3>
+        <p class="project-desc">
+          A lightweight paint and sketching board utilizing the HTML5 Canvas API. Supports drawing freehand vector lines, 
+          rectangles, circles, custom color choices, line stroke weights, and clear functions.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">HTML5 Canvas</span>
+          <span class="project-tag">JavaScript</span>
+          <span class="project-tag">CSS Flex</span>
+        </div>
+        <div class="project-links">
+          <a href="#canvas-lab" class="project-link"><i class="fa-solid fa-paint-brush"></i> Try Drawing Board</a>
+        </div>
+      </div>
+
+      <!-- Project 3: Data Science project -->
+      <div class="glass-card project-card" data-category="aiml">
+        <div class="project-image-box">
+          <div class="project-img-placeholder"><i class="fa-solid fa-chart-line"></i></div>
+        </div>
+        <div class="project-meta">
+          <span class="project-category">Data Science</span>
+          <span class="project-tag">Python</span>
+        </div>
+        <h3 class="project-title">Exploratory Data Analysis Hub</h3>
+        <p class="project-desc">
+          An end-to-end Python pipeline built to clean, pre-process, and analyze public datasets. Employs Pandas for 
+          feature manipulation and Matplotlib/Seaborn to generate insightful dashboards and correlations.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">Pandas</span>
+          <span class="project-tag">Matplotlib</span>
+          <span class="project-tag">EDA</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com" target="_blank" rel="noopener" class="project-link"><i class="fa-brands fa-github"></i> Source Code</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIVE INTERACTIVE LAB: SUDOKU SOLVER WIDGET -->
+    <div class="glass-card interactive-lab-container" id="sudoku-lab">
+      <div class="lab-header">
+        <span class="section-tag"><i class="fa-solid fa-microchip"></i> Live Lab #1</span>
+        <h3>Sudoku Solver Backtracking Visualizer</h3>
+      </div>
+      <div class="lab-grid">
+        <div class="sudoku-app-wrapper">
+          <div class="sudoku-grid" id="sudokuGrid">
+            <!-- 81 Inputs will be generated via JavaScript -->
+          </div>
+          <div class="sudoku-controls">
+            <button class="sudoku-btn btn-run" id="btnSolve" onclick="startSudokuSolving()"><i class="fa-solid fa-play"></i> Solve Visualizer</button>
+            <button class="sudoku-btn btn-run" id="btnSolveInstant" onclick="solveInstant()"><i class="fa-solid fa-bolt"></i> Solve Instantly</button>
+            <button class="sudoku-btn" id="btnReset" onclick="resetSudokuGrid()"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+            <button class="sudoku-btn" id="btnClear" onclick="clearSudokuGrid()"><i class="fa-solid fa-trash"></i> Clear All</button>
+          </div>
+          <div class="sudoku-speed">
+            <label for="speedSlider">Speed Control:</label>
+            <input type="range" id="speedSlider" min="1" max="150" value="40" aria-label="Visualizer Speed">
+            <span id="speedValue">40ms</span>
+          </div>
+        </div>
+        <div class="lab-desc">
+          <h3>How it Works</h3>
+          <p>
+            The Sudoku solver uses a depth-first search **backtracking algorithm**. 
+            It systematically tests numbers from 1 to 9 in empty cells, validating constraint safety (no duplicates in rows, columns, and 3x3 subgrids).
+          </p>
+          <p>
+            When a conflict arises, the algorithm steps backward (backtracks) and tries alternative options.
+          </p>
+          <ul class="lab-features">
+            <li><li><i class="fa-solid fa-circle-check"></i> Interactive editing (fill cells yourself)</li>
+            <li><i class="fa-solid fa-circle-check"></i> Step-by-step state visualization (Orange: searching, Green: correct step)</li>
+            <li><i class="fa-solid fa-circle-check"></i> Adjustable solving delay</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIVE INTERACTIVE LAB: 2D CANVAS GRAPHICS EDITOR WIDGET -->
+    <div class="glass-card interactive-lab-container" id="canvas-lab" style="margin-top: 40px;">
+      <div class="lab-header">
+        <span class="section-tag"><i class="fa-solid fa-paint-brush"></i> Live Lab #2</span>
+        <h3>Interactive 2D Graphics Canvas Editor</h3>
+      </div>
+      <div class="lab-grid">
+        <div class="canvas-app-wrapper">
+          <div class="canvas-toolbar">
+            <!-- Drawing Tool Selector -->
+            <div class="toolbar-group">
+              <span class="toolbar-label">Tool</span>
+              <button class="tool-btn active" id="tool-pencil" onclick="setTool('pencil')" title="Pencil"><i class="fa-solid fa-pencil"></i></button>
+              <button class="tool-btn" id="tool-line" onclick="setTool('line')" title="Draw Line"><i class="fa-solid fa-slash"></i></button>
+              <button class="tool-btn" id="tool-rect" onclick="setTool('rect')" title="Draw Rectangle"><i class="fa-regular fa-square"></i></button>
+              <button class="tool-btn" id="tool-circle" onclick="setTool('circle')" title="Draw Circle"><i class="fa-regular fa-circle"></i></button>
+            </div>
+            
+            <!-- Color Selector -->
+            <div class="toolbar-group">
+              <span class="toolbar-label">Color</span>
+              <button class="color-picker-btn active" style="background-color: #06b6d4;" onclick="setColor('#06b6d4', this)"></button>
+              <button class="color-picker-btn" style="background-color: #8b5cf6;" onclick="setColor('#8b5cf6', this)"></button>
+              <button class="color-picker-btn" style="background-color: #ec4899;" onclick="setColor('#ec4899', this)"></button>
+              <button class="color-picker-btn" style="background-color: #10b981;" onclick="setColor('#10b981', this)"></button>
+              <button class="color-picker-btn" style="background-color: #ffffff;" onclick="setColor('#ffffff', this)"></button>
+            </div>
+
+            <!-- Brush Size -->
+            <div class="toolbar-group">
+              <span class="toolbar-label">Size</span>
+              <input type="range" class="brush-slider" id="brushSize" min="1" max="20" value="4" onchange="setBrushSize(this.value)" aria-label="Brush Size">
+              <span id="brushValue" style="font-family: 'Fira Code', monospace; font-size: 0.8rem;">4px</span>
+            </div>
+
+            <!-- Clear & Operations -->
+            <div class="toolbar-group" style="margin-left: auto;">
+              <button class="sudoku-btn" onclick="clearCanvas()"><i class="fa-solid fa-eraser"></i> Clear</button>
+            </div>
+          </div>
+
+          <div class="canvas-container">
+            <canvas id="paintCanvas"></canvas>
+          </div>
+        </div>
+        <div class="lab-desc">
+          <h3>HTML5 Canvas Laboratory</h3>
+          <p>
+            An interactive drawing terminal executing inside a custom vector canvas container. Demonstrates state-driven client rendering.
+          </p>
+          <p>
+            Change tools, adjust weight, pick vibrant colors, and sketch diagrams or mockups. 
+          </p>
+          <ul class="lab-features">
+            <li><i class="fa-solid fa-circle-check"></i> Standard line vector paths</li>
+            <li><i class="fa-solid fa-circle-check"></i> Rectangle & Circle shape generation</li>
+            <li><i class="fa-solid fa-circle-check"></i> Mobile touch-gesture support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS & ACHIEVEMENTS SECTION -->
+  <section id="certifications">
+    <div class="section-header">
+      <span class="section-tag">Credentials</span>
+      <h2 class="section-title">Certifications & <span>Achievements</span></h2>
+    </div>
+    <div class="certs-grid">
+      <!-- Cert 1 -->
+      <div class="glass-card cert-card">
+        <div class="cert-badge"><i class="fa-solid fa-certificate"></i></div>
+        <h3 class="cert-title">Python Core Certification</h3>
+        <span class="cert-issuer">Udemy / Coursera</span>
+        <span class="cert-date">Issued Oct 2025</span>
+        <p class="cert-desc">Detailed learning of Python programming foundations, collections, OOP, list comprehensions, and system libraries.</p>
+      </div>
+
+      <!-- Cert 2 -->
+      <div class="glass-card cert-card">
+        <div class="cert-badge"><i class="fa-solid fa-robot"></i></div>
+        <h3 class="cert-title">Machine Learning Foundations</h3>
+        <span class="cert-issuer">Kaggle / DeepLearning.AI</span>
+        <span class="cert-date">Issued Jan 2026</span>
+        <p class="cert-desc">Acquired concepts of supervised training, linear regression, clustering, decision trees, and dataset pre-processing paradigms.</p>
+      </div>
+
+      <!-- Cert 3: Competition Achievement -->
+      <div class="glass-card cert-card">
+        <div class="cert-badge"><i class="fa-solid fa-trophy"></i></div>
+        <h3 class="cert-title">Coding Hackathon Competitor</h3>
+        <span class="cert-issuer">REVA University HackFest</span>
+        <span class="cert-date">Feb 2026</span>
+        <p class="cert-desc">Participated in a 24-hour campus hackathon, collaborating to design algorithms for automated visual tracking.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOADABLE RESUME SECTION -->
+  <section id="resume">
+    <div class="section-header">
+      <span class="section-tag">CV</span>
+      <h2 class="section-title">Professional <span>Resume</span></h2>
+    </div>
+    <div class="resume-container">
+      <div class="resume-preview-box">
+        <div class="resume-header-preview">
+          <h2>Gowrishankar H</h2>
+          <p>B.Tech AIML Student | REVA University</p>
+          <p>Email: gowrishankar.h@example.com | Phone: +91 98765 43210 | Bangalore, India</p>
+        </div>
+
+        <div class="resume-section-preview">
+          <h3>Career Objective</h3>
+          <p>Motivated Artificial Intelligence & Machine Learning undergraduate with solid foundations in Python, C, and algorithm implementation. Aiming to expand intelligence systems research and contribute toward industrial scale products.</p>
+        </div>
+
+        <div class="resume-section-preview">
+          <h3>Education</h3>
+          <p><strong>B.Tech in Artificial Intelligence & Machine Learning</strong> (2025 - 2029)<br>
+          REVA University, Bangalore. Current CGPA: (Ongoing / First Year)</p>
+        </div>
+
+        <div class="resume-section-preview">
+          <h3>Technical Skills</h3>
+          <p><strong>Languages:</strong> Python, C, Javascript, HTML5, CSS3<br>
+          <strong>Concepts:</strong> Machine Learning, Data Analytics, Logic Design, Backtracking Algorithms</p>
+        </div>
+
+        <div class="resume-section-preview">
+          <h3>Projects</h3>
+          <p><strong>Sudoku Solver visualizer:</strong> Recursive backtracking visualization using JS.<br>
+          <strong>2D Vector Graphics Canvas:</strong> Drawing application leveraging HTML5 Canvas.</p>
+        </div>
+      </div>
+      <a href="resume.html" target="_blank" download="Gowrishankar_H_Resume.html" class="btn btn-primary">
+        <i class="fa-solid fa-file-arrow-down"></i> Download Resume (HTML Format)
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="section-header">
+      <span class="section-tag">Let's Connect</span>
+      <h2 class="section-title">Contact <span>Me</span></h2>
+    </div>
+    <div class="contact-grid">
+      <!-- Contact Info Details -->
+      <div class="glass-card contact-info">
+        <h3>Contact Details</h3>
+        
+        <div class="contact-detail-card">
+          <div class="contact-icon-box"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <div class="contact-label">Email</div>
+            <a href="mailto:gowrishankar.h@example.com" class="contact-value">gowrishankar.h@example.com</a>
+          </div>
+        </div>
+
+        <div class="contact-detail-card">
+          <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <a href="tel:+919876543210" class="contact-value">+91 98765 43210</a>
+          </div>
+        </div>
+
+        <div class="contact-detail-card">
+          <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <div class="contact-label">Location</div>
+            <span class="contact-value">REVA University Campus, Bangalore</span>
+          </div>
+        </div>
+
+        <div>
+          <h4 style="margin-bottom: 15px; font-weight: 600;">Social Profiles</h4>
+          <div class="social-links">
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="glass-card">
+        <h3>Send a Message</h3>
+        <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+          <div class="form-group">
+            <label for="form-name">Name</label>
+            <input type="text" id="form-name" required placeholder="Your Name">
+          </div>
+          <div class="form-group">
+            <label for="form-email">Email</label>
+            <input type="email" id="form-email" required placeholder="Your Email">
+          </div>
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" rows="5" required placeholder="Tell me about your project or inquiry..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary"><i class="fa-regular fa-paper-plane"></i> Send Message</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Gowrishankar H. Powered by <span>AI & Machine Learning</span></p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
